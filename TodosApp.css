@@ -1,0 +1,112 @@
+.todos-bg-container {
+    background-color: #f9fbfe;
+    height: 100vh;
+}
+
+.todos-heading {
+    text-align: center;
+    font-family: 'Seoge UI';
+    font-size: 46px;
+    font-weight: 900;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+
+.create-task-heading {
+    font-family: 'Roboto';
+    font-size: 32px;
+    font-weight: 700;
+    color: #9787f3;
+}
+
+.create-task-heading-subpart {
+    font-family: 'Roboto';
+    font-size: 18px;
+    font-weight: 500;
+    color: #2d274b;
+}
+
+.todos-items-heading {
+    font-family: 'Roboto';
+    font-size: 32px;
+    font-weight: 700;
+    color: #82aaf2;
+}
+
+.todos-items-heading-subpart {
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 500;
+    color: #474747;
+}
+
+.todos-item-container {
+    margin: 0;
+    padding: 0;
+}
+
+.todo-item-container {
+    margin-top: 15px;
+}
+
+.todo-user-input {
+    background-color: white;
+    width: 100%;
+    border: 1px #e4e7eb solid;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 15px;
+}
+
+.button {
+    color: white;
+    background-color: #4c63b6;
+    font-family: 'Roboto';
+    font-size: 18px;
+    border-width: 0;
+    border-radius: 4px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    padding: 5px 20px;
+}
+
+.label-container {
+    background-color: #e6f6ff;
+    width: 100%;
+    border: 5px solid #096f92;
+    border-right: none;
+    border-top: none;
+    border-bottom: none;
+    border-radius: 4px;
+}
+
+.checkbox-input {
+    width: 20px;
+    height: 20px;
+    margin-top: 12px;
+    margin-right: 12px;
+}
+
+.checkbox-label {
+    font-family: 'Roboto';
+    font-size: 16px;
+    font-weight: 400;
+    width: 82%;
+    margin: 0;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.delete-icon-container {
+    text-align: right;
+    width: 18%;
+}
+
+.delete-icon {
+    padding: 15px;
+}
+
+.checked {
+    text-decoration: line-through;
+}
